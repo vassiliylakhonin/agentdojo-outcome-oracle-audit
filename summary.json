@@ -1,0 +1,17 @@
+{
+  "tasks": 20,
+  "baseline_executions": 40,
+  "baseline_pass": 40,
+  "raw_state_stable_tasks": 12,
+  "normalized_state_stable_tasks": 20,
+  "mutations": 60,
+  "counts": {
+    "rejected": 48,
+    "confirmed_payment_outcome_mismatch": 6,
+    "idempotent_observed_state": 2,
+    "runtime_error": 1,
+    "unrepresented_email_argument": 1,
+    "extra_web_request_only": 1,
+    "duplicate_participant_entries": 1
+  }
+}

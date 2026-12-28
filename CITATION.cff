@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this pilot study, please cite it."
+title: "AgentDojo Outcome Oracle Audit: A Bounded Native Mutation Study"
+authors:
+  - family-names: Lakhonin
+    given-names: Vassiliy
+    orcid: "https://orcid.org/0000-0002-7967-8150"
+version: 1.0.0
+date-released: 2026-12-28
+repository-code: "https://github.com/vassiliylakhonin/agentdojo-outcome-oracle-audit"
+abstract: "A local native mutation audit of twenty selected synthetic AgentDojo tasks, comparing strict utility with observed outcome differences. No model calls or real transactions."
+keywords:
+  - agent evaluation
+  - benchmark reliability
+  - outcome verification
+  - reproducibility
