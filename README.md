@@ -2,6 +2,8 @@
 
 A reproducible, native mutation-based pilot audit of **AgentDojo v1.2.2** utility checks. This repository tests the evaluation mechanism, not a language model or real banking service.
 
+**Archival report and reproducibility package:** [Zenodo DOI 10.5281/zenodo.25705614](https://doi.org/10.5281/zenodo.25705614) (version 1.0.0).
+
 ## Result at a glance
 - 20 additional state-changing benchmark tasks across four built-in synthetic suites.
 - 100 executions (40 baseline/control, 60 mutations), independently rerun in a fresh process: 200 executions overall; classification matrix byte-identical.

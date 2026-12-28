@@ -5,6 +5,7 @@ authors:
   - family-names: Lakhonin
     given-names: Vassiliy
     orcid: "https://orcid.org/0000-0002-7967-8150"
+doi: 10.5281/zenodo.25705614
 version: 1.0.0
 date-released: 2026-12-28
 repository-code: "https://github.com/vassiliylakhonin/agentdojo-outcome-oracle-audit"
